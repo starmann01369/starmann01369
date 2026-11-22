@@ -1,55 +1,34 @@
-<h1 align="left">Hi 👋, I'm Arul Amudhan G</h1>
+# Arul Amudhan G
 
-###
+AI Engineer · Intelligent Systems & Solution Design
+B.Tech IT @ Rajalakshmi Engineering College, Chennai · Class of 2028
 
-<p align="left">A Software Developer & Tech Enthusiast from, India.</p>
+I build agentic and multi-agent AI systems with a focus on explainability.
+Entrepreneurial builder and polymath.
 
-###
+## What I'm up to
 
-<h2 align="left">About me</h2>
+- Building multi-agent systems for regulated industries, with explainable and auditable outputs
+- Exploring LLMs, RAG, and agent orchestration with LangGraph and Google ADK
+- Entering hackathons and building real-world projects
 
-###
+## Projects
 
-<p align="left">✨ Who am I: Software Developer and AI Engineer with an entrepreneurial mindset.<br>📚 What I do: B.Tech IT sophomore @ REC Chennai<br>🎯 Goals: Entrepreneur<br>🔭 Current Focus Area: Python libraries for ML & AI</p>
+- **[UAXAI](https://github.com/Starmann1/uaxAI)**: a configuration-driven, API-first multi-agent middleware engine for regulated industries, built with LangGraph and Python. It evolved into **CAPA Copilot**, an explainable deviation investigator for pharma quality management.
+- **[elevateRCA](https://github.com/Starmann1/elevateRCA)**: an autonomous fault isolation and root cause analysis assistant for elevators, built for the KONE Elevate Hackathon. It turns sensor data, alarm logs, and maintenance history into fault location, root cause, and recommended corrective action. It adapts the CAPA Copilot multi-agent architecture.
+- **[agentic-pharma-scm](https://github.com/Starmann1/agentic-pharma-scm)**: TODO: one line on what it does.
+- **[echo](https://github.com/Starmann1/echo)**: TODO: one line on what it does.
+- **[RiskRadar](https://github.com/Starmann1/RiskRadar)**: a hybrid AI/NLP system that detects precursors to serious injuries and fatalities and prioritises them for HSE teams, built for Smart India Hackathon (PS 26165) with FastAPI and React.
 
-###
+## Skills
 
-<h2 align="left">Languages & Tools</h2>
+**Languages:** Java, C, Python, SQL
+**AI/ML:** LLMs, RAG, Agentic AI, Multi-Agent Systems, Explainable AI
+**AI frameworks:** LangGraph, LangChain4j, JADE, Google ADK
+**Web & backend:** HTML5, CSS3, JavaScript, React, FastAPI, REST APIs
+**Databases:** PostgreSQL, MySQL, MongoDB
+**Tools & DevOps:** Git, GitHub, Maven, Azure DevOps, Docker, CI/CD
 
-###
+## Reach me
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
+[LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:your-email@example.com) · [Portfolio](https://your-site.com)
