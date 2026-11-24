@@ -44,12 +44,12 @@ Behavioural Economics, Consciousness, and Geopolitics.
 
 ## Skills
 
-**Languages:** Java, C, Python, SQL
-**AI/ML:** LLMs, RAG, Agentic AI, Multi-Agent Systems, Explainable AI
-**AI Frameworks:** LangGraph, LangChain4j, JADE, Google ADK
-**Web & Backend:** HTML5, CSS3, JavaScript, React, FastAPI, REST APIs
-**Databases:** PostgreSQL, MySQL, MongoDB
-**Tools & DevOps:** Git, GitHub, Maven, Azure DevOps, Docker, CI/CD
+**Languages:** Java, C, Python, SQL<br>
+**AI/ML:** LLMs, RAG, Agentic AI, Multi-Agent Systems, Explainable AI<br>
+**AI Frameworks:** LangGraph, LangChain4j, JADE, Google ADK<br>
+**Web & Backend:** HTML5, CSS3, JavaScript, React, FastAPI, REST APIs<br>
+**Databases:** PostgreSQL, MySQL, MongoDB<br>
+**Tools & DevOps:** Git, GitHub, Maven, Azure DevOps, Docker, CI/CD<br>
 
 ## Reach me
 
