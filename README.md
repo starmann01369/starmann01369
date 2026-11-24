@@ -1,6 +1,6 @@
 # Arul Amudhan G
 
-AI Engineer focused on Intelligent Systems, Agentic AI, Multi-Agent Systems, and Solution Design.
+AI Engineer focused on Intelligent Systems, Agentic AI, Multi-Agent Systems, and Solution Design.<br>
 B.Tech IT student at Rajalakshmi Engineering College, Chennai (Class of 2028).
 
 
