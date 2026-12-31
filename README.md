@@ -38,7 +38,7 @@ B.Tech IT student at Rajalakshmi Engineering College, Chennai (Class of 2028).
 
 ## Areas of Interest
 
-AI & Intelligent Systems, Cyber-Physical Systems, Physical AI, 
+AI & Intelligent Systems, Neuro-Symbolic AI, Cyber-Physical Systems, Physical AI, 
 Astrophysics, Physics, Entrepreneurship, Philosophy, 
 Cognitive Psychology, Cognitive Science, Neuroscience, 
 Behavioural Economics, Consciousness, and Geopolitics.
